@@ -1,0 +1,13 @@
+{
+  "n_obs": 50000,
+  "n_steps": 2500,
+  "relative_frobenius": 0.5301724131428788,
+  "spearman_off_diag": 0.7291205237445068,
+  "pearson_off_diag": 0.8991420275931337,
+  "precision_at_top10_negative": 0.7,
+  "precision_at_top25_negative": 0.84,
+  "precision_at_top50_negative": 0.68,
+  "elapsed_sec": 266.6015450954437,
+  "H_true_frobenius": 7.020837789476618,
+  "H_hat_frobenius": 8.1951368385851
+}

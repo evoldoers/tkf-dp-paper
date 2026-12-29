@@ -1,0 +1,145 @@
+{
+  "targets": [
+    "PF01817",
+    "PF01302",
+    "PF01388",
+    "PF01035",
+    "PF00366"
+  ],
+  "results": [
+    {
+      "h_file": "results/exp2_seed_pdb/H_pooled.npy",
+      "H_norm": 40.61096939131317,
+      "aggregate_recall_8": 0.0,
+      "per_family": [
+        {
+          "family": "PF01817",
+          "L": 80,
+          "pdb_truth_8": 19,
+          "pdb_truth_10": 30,
+          "avg_pair_count": 9.0,
+          "recall_8": 0.0,
+          "precision_8": 0.0,
+          "recall_10": 0.0,
+          "precision_10": 0.0,
+          "random_expected_hits": 0.060211267605633806
+        },
+        {
+          "family": "PF01302",
+          "L": 65,
+          "pdb_truth_8": 24,
+          "pdb_truth_10": 25,
+          "avg_pair_count": 19.9875,
+          "recall_8": 0.0,
+          "precision_8": 0.0,
+          "recall_10": 0.0,
+          "precision_10": 0.0,
+          "random_expected_hits": 0.2635714285714286
+        },
+        {
+          "family": "PF01388",
+          "L": 88,
+          "pdb_truth_8": 31,
+          "pdb_truth_10": 36,
+          "avg_pair_count": 29.775,
+          "recall_8": 0.0,
+          "precision_8": 0.0,
+          "recall_10": 0.0,
+          "precision_10": 0.0,
+          "random_expected_hits": 0.2655422899884925
+        },
+        {
+          "family": "PF01035",
+          "L": 81,
+          "pdb_truth_8": 30,
+          "pdb_truth_10": 38,
+          "avg_pair_count": 17.0,
+          "recall_8": 0.0,
+          "precision_8": 0.0,
+          "recall_10": 0.0,
+          "precision_10": 0.0,
+          "random_expected_hits": 0.1748971193415638
+        },
+        {
+          "family": "PF00366",
+          "L": 68,
+          "pdb_truth_8": 25,
+          "pdb_truth_10": 28,
+          "avg_pair_count": 17.075,
+          "recall_8": 0.0,
+          "precision_8": 0.0,
+          "recall_10": 0.0,
+          "precision_10": 0.0,
+          "random_expected_hits": 0.21279910269192423
+        }
+      ]
+    },
+    {
+      "h_file": "results/exp2_seed_random/H_pooled.npy",
+      "H_norm": 37.131319744918784,
+      "aggregate_recall_8": 0.0,
+      "per_family": [
+        {
+          "family": "PF01817",
+          "L": 80,
+          "pdb_truth_8": 19,
+          "pdb_truth_10": 30,
+          "avg_pair_count": 8.0,
+          "recall_8": 0.0,
+          "precision_8": 0.0,
+          "recall_10": 0.0,
+          "precision_10": 0.0,
+          "random_expected_hits": 0.05352112676056338
+        },
+        {
+          "family": "PF01302",
+          "L": 65,
+          "pdb_truth_8": 24,
+          "pdb_truth_10": 25,
+          "avg_pair_count": 19.225,
+          "recall_8": 0.0,
+          "precision_8": 0.0,
+          "recall_10": 0.0,
+          "precision_10": 0.0,
+          "random_expected_hits": 0.25351648351648354
+        },
+        {
+          "family": "PF01388",
+          "L": 88,
+          "pdb_truth_8": 31,
+          "pdb_truth_10": 36,
+          "avg_pair_count": 30.0125,
+          "recall_8": 0.0,
+          "precision_8": 0.0,
+          "recall_10": 0.0,
+          "precision_10": 0.0,
+          "random_expected_hits": 0.26766038550057536
+        },
+        {
+          "family": "PF01035",
+          "L": 81,
+          "pdb_truth_8": 30,
+          "pdb_truth_10": 38,
+          "avg_pair_count": 17.1375,
+          "recall_8": 0.0,
+          "precision_8": 0.0,
+          "recall_10": 0.0,
+          "precision_10": 0.0,
+          "random_expected_hits": 0.17631172839506173
+        },
+        {
+          "family": "PF00366",
+          "L": 68,
+          "pdb_truth_8": 25,
+          "pdb_truth_10": 28,
+          "avg_pair_count": 16.875,
+          "recall_8": 0.0,
+          "precision_8": 0.0,
+          "recall_10": 0.0,
+          "precision_10": 0.0,
+          "random_expected_hits": 0.21030658025922233
+        }
+      ]
+    }
+  ]
+}

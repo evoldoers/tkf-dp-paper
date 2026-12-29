@@ -1,0 +1,665 @@
+[
+  {
+    "label": "K=1 zero",
+    "K": 1,
+    "total_mean": -12069.945243069778,
+    "per_family": [
+      {
+        "family": "PF07867",
+        "score_mean": -1457.8639216338784,
+        "score_logsumexp": -1456.1828705393411,
+        "score_best": -1455.1293571951321,
+        "n_samples": 30,
+        "n_pairs_mean": 13.966666666666667,
+        "class_balance_mean": [
+          73.0
+        ]
+      },
+      {
+        "family": "PF24155",
+        "score_mean": -846.7544904654595,
+        "score_logsumexp": -845.8217578879412,
+        "score_best": -844.9187477721197,
+        "n_samples": 30,
+        "n_pairs_mean": 8.966666666666667,
+        "class_balance_mean": [
+          54.0
+        ]
+      },
+      {
+        "family": "PF00832",
+        "score_mean": -976.3933222369409,
+        "score_logsumexp": -975.5138614323843,
+        "score_best": -974.8839049570315,
+        "n_samples": 30,
+        "n_pairs_mean": 6.5,
+        "class_balance_mean": [
+          42.0
+        ]
+      },
+      {
+        "family": "PF26476",
+        "score_mean": -1148.5678586492554,
+        "score_logsumexp": -1143.2014316061975,
+        "score_best": -1140.1787259271425,
+        "n_samples": 30,
+        "n_pairs_mean": 14.733333333333333,
+        "class_balance_mean": [
+          70.0
+        ]
+      },
+      {
+        "family": "PF02957",
+        "score_mean": -2746.10968782328,
+        "score_logsumexp": -2738.9049528456003,
+        "score_best": -2735.6970536535837,
+        "n_samples": 30,
+        "n_pairs_mean": 21.433333333333334,
+        "class_balance_mean": [
+          62.0
+        ]
+      },
+      {
+        "family": "PF21314",
+        "score_mean": -1028.2813650273022,
+        "score_logsumexp": -1025.1280664816022,
+        "score_best": -1022.832709747046,
+        "n_samples": 30,
+        "n_pairs_mean": 7.8,
+        "class_balance_mean": [
+          40.0
+        ]
+      },
+      {
+        "family": "PF18517",
+        "score_mean": -2691.53588799672,
+        "score_logsumexp": -2689.1129767425173,
+        "score_best": -2687.814918158995,
+        "n_samples": 30,
+        "n_pairs_mean": 15.433333333333334,
+        "class_balance_mean": [
+          63.0
+        ]
+      },
+      {
+        "family": "PF25449",
+        "score_mean": -1174.438709236944,
+        "score_logsumexp": -1174.4387092369439,
+        "score_best": -1174.4387092369375,
+        "n_samples": 30,
+        "n_pairs_mean": 2.933333333333333,
+        "class_balance_mean": [
+          30.0
+        ]
+      }
+    ]
+  },
+  {
+    "label": "K=1: results/exp2_K1_nofilter_pdb/H_slices.npy",
+    "K": 1,
+    "total_mean": -11673.496834285523,
+    "is_tsb": false,
+    "per_family": [
+      {
+        "family": "PF07867",
+        "score_mean": -1403.9847082449821,
+        "score_logsumexp": -1391.8689015203115,
+        "score_best": -1388.580550180382,
+        "n_samples": 30,
+        "n_pairs_mean": 16.266666666666666,
+        "class_balance_mean": [
+          73.0
+        ]
+      },
+      {
+        "family": "PF24155",
+        "score_mean": -825.6769484988,
+        "score_logsumexp": -817.6015375037597,
+        "score_best": -814.5930114866202,
+        "n_samples": 30,
+        "n_pairs_mean": 9.7,
+        "class_balance_mean": [
+          54.0
+        ]
+      },
+      {
+        "family": "PF00832",
+        "score_mean": -950.6995403899332,
+        "score_logsumexp": -940.7113498465282,
+        "score_best": -937.5741012637526,
+        "n_samples": 30,
+        "n_pairs_mean": 9.4,
+        "class_balance_mean": [
+          42.0
+        ]
+      },
+      {
+        "family": "PF26476",
+        "score_mean": -1073.7890290325895,
+        "score_logsumexp": -1059.964811929091,
+        "score_best": -1056.5667958517708,
+        "n_samples": 30,
+        "n_pairs_mean": 18.8,
+        "class_balance_mean": [
+          70.0
+        ]
+      },
+      {
+        "family": "PF02957",
+        "score_mean": -2690.4103209386803,
+        "score_logsumexp": -2684.713472158897,
+        "score_best": -2682.0915867764784,
+        "n_samples": 30,
+        "n_pairs_mean": 19.333333333333332,
+        "class_balance_mean": [
+          62.0
+        ]
+      },
+      {
+        "family": "PF21314",
+        "score_mean": -982.6035406567656,
+        "score_logsumexp": -975.9892653360764,
+        "score_best": -972.8236983562604,
+        "n_samples": 30,
+        "n_pairs_mean": 11.1,
+        "class_balance_mean": [
+          40.0
+        ]
+      },
+      {
+        "family": "PF18517",
+        "score_mean": -2650.92650046058,
+        "score_logsumexp": -2643.5402719840886,
+        "score_best": -2640.717948641942,
+        "n_samples": 30,
+        "n_pairs_mean": 15.166666666666666,
+        "class_balance_mean": [
+          63.0
+        ]
+      },
+      {
+        "family": "PF25449",
+        "score_mean": -1095.406246063192,
+        "score_logsumexp": -1092.6948360715119,
+        "score_best": -1090.5869596717246,
+        "n_samples": 30,
+        "n_pairs_mean": 7.833333333333333,
+        "class_balance_mean": [
+          30.0
+        ]
+      }
+    ]
+  },
+  {
+    "label": "K=2: results/exp2_K2_pdb/H_slices.npy",
+    "K": 2,
+    "total_mean": -11581.931827450831,
+    "is_tsb": false,
+    "per_family": [
+      {
+        "family": "PF07867",
+        "score_mean": -1389.9924639716692,
+        "score_logsumexp": -1374.7551670482255,
+        "score_best": -1371.6370613048937,
+        "n_samples": 30,
+        "n_pairs_mean": 16.833333333333332,
+        "class_balance_mean": [
+          27.066666666666666,
+          45.93333333333333
+        ]
+      },
+      {
+        "family": "PF24155",
+        "score_mean": -823.0030170779365,
+        "score_logsumexp": -809.9837016457722,
+        "score_best": -806.5836663597133,
+        "n_samples": 30,
+        "n_pairs_mean": 9.166666666666666,
+        "class_balance_mean": [
+          35.3,
+          18.7
+        ]
+      },
+      {
+        "family": "PF00832",
+        "score_mean": -921.9761309472868,
+        "score_logsumexp": -909.4254485309938,
+        "score_best": -906.429499533739,
+        "n_samples": 30,
+        "n_pairs_mean": 10.733333333333333,
+        "class_balance_mean": [
+          10.0,
+          32.0
+        ]
+      },
+      {
+        "family": "PF26476",
+        "score_mean": -1042.6868981044588,
+        "score_logsumexp": -1027.4275416588177,
+        "score_best": -1024.1111455435673,
+        "n_samples": 30,
+        "n_pairs_mean": 21.733333333333334,
+        "class_balance_mean": [
+          42.03333333333333,
+          27.966666666666665
+        ]
+      },
+      {
+        "family": "PF02957",
+        "score_mean": -2670.8710719864607,
+        "score_logsumexp": -2667.407950431944,
+        "score_best": -2664.744276303916,
+        "n_samples": 30,
+        "n_pairs_mean": 19.133333333333333,
+        "class_balance_mean": [
+          21.633333333333333,
+          40.36666666666667
+        ]
+      },
+      {
+        "family": "PF21314",
+        "score_mean": -998.3908437570626,
+        "score_logsumexp": -987.3251043591223,
+        "score_best": -984.0371562681115,
+        "n_samples": 30,
+        "n_pairs_mean": 10.033333333333333,
+        "class_balance_mean": [
+          15.266666666666667,
+          24.733333333333334
+        ]
+      },
+      {
+        "family": "PF18517",
+        "score_mean": -2641.375400438244,
+        "score_logsumexp": -2633.189868873857,
+        "score_best": -2630.071466238552,
+        "n_samples": 30,
+        "n_pairs_mean": 15.266666666666667,
+        "class_balance_mean": [
+          60.93333333333333,
+          2.066666666666667
+        ]
+      },
+      {
+        "family": "PF25449",
+        "score_mean": -1093.6360011677111,
+        "score_logsumexp": -1086.5467225891994,
+        "score_best": -1083.2259779663432,
+        "n_samples": 30,
+        "n_pairs_mean": 8.033333333333333,
+        "class_balance_mean": [
+          10.766666666666667,
+          19.233333333333334
+        ]
+      }
+    ]
+  },
+  {
+    "label": "K=3: results/exp2_K3_pdb/H_slices.npy",
+    "K": 3,
+    "total_mean": -11433.707902505748,
+    "is_tsb": false,
+    "per_family": [
+      {
+        "family": "PF07867",
+        "score_mean": -1355.3863896994185,
+        "score_logsumexp": -1338.5963241165155,
+        "score_best": -1335.3983565990331,
+        "n_samples": 30,
+        "n_pairs_mean": 20.8,
+        "class_balance_mean": [
+          17.366666666666667,
+          37.766666666666666,
+          17.866666666666667
+        ]
+      },
+      {
+        "family": "PF24155",
+        "score_mean": -803.7858766826425,
+        "score_logsumexp": -792.4684079505816,
+        "score_best": -789.3800041804424,
+        "n_samples": 30,
+        "n_pairs_mean": 11.433333333333334,
+        "class_balance_mean": [
+          8.4,
+          23.666666666666668,
+          21.933333333333334
+        ]
+      },
+      {
+        "family": "PF00832",
+        "score_mean": -919.4351976986715,
+        "score_logsumexp": -911.6016290474586,
+        "score_best": -909.1780943753338,
+        "n_samples": 30,
+        "n_pairs_mean": 11.066666666666666,
+        "class_balance_mean": [
+          1.0,
+          1.4,
+          39.6
+        ]
+      },
+      {
+        "family": "PF26476",
+        "score_mean": -1032.743784703191,
+        "score_logsumexp": -1018.8685660866691,
+        "score_best": -1015.5101543664266,
+        "n_samples": 30,
+        "n_pairs_mean": 21.833333333333332,
+        "class_balance_mean": [
+          30.1,
+          39.166666666666664,
+          0.7333333333333333
+        ]
+      },
+      {
+        "family": "PF02957",
+        "score_mean": -2673.969327376621,
+        "score_logsumexp": -2664.710690793852,
+        "score_best": -2661.4545093689076,
+        "n_samples": 30,
+        "n_pairs_mean": 19.333333333333332,
+        "class_balance_mean": [
+          13.8,
+          31.966666666666665,
+          16.233333333333334
+        ]
+      },
+      {
+        "family": "PF21314",
+        "score_mean": -979.3817167268935,
+        "score_logsumexp": -967.7376816380881,
+        "score_best": -964.3637068237105,
+        "n_samples": 30,
+        "n_pairs_mean": 11.466666666666667,
+        "class_balance_mean": [
+          4.2,
+          20.733333333333334,
+          15.066666666666666
+        ]
+      },
+      {
+        "family": "PF18517",
+        "score_mean": -2586.8620475865464,
+        "score_logsumexp": -2575.7160932079837,
+        "score_best": -2572.347254030332,
+        "n_samples": 30,
+        "n_pairs_mean": 17.333333333333332,
+        "class_balance_mean": [
+          30.6,
+          20.433333333333334,
+          11.966666666666667
+        ]
+      },
+      {
+        "family": "PF25449",
+        "score_mean": -1082.1435620317638,
+        "score_logsumexp": -1074.44629647805,
+        "score_best": -1071.3054128737933,
+        "n_samples": 30,
+        "n_pairs_mean": 8.533333333333333,
+        "class_balance_mean": [
+          6.033333333333333,
+          9.566666666666666,
+          14.4
+        ]
+      }
+    ]
+  },
+  {
+    "label": "K=8: results/exp2_TSB_K8/H_slices.npy",
+    "K": 8,
+    "total_mean": -11310.864351289732,
+    "is_tsb": true,
+    "per_family": [
+      {
+        "family": "PF07867",
+        "score_mean": -1351.3278615460088,
+        "score_logsumexp": -1336.450325241862,
+        "score_best": -1333.234191078202,
+        "n_samples": 30,
+        "n_pairs_mean": 20.733333333333334,
+        "class_balance_mean": [
+          22.133333333333333,
+          21.266666666666666,
+          14.0,
+          6.266666666666667,
+          7.4,
+          0.9333333333333333,
+          0.43333333333333335,
+          0.5666666666666667
+        ]
+      },
+      {
+        "family": "PF24155",
+        "score_mean": -816.0143388764711,
+        "score_logsumexp": -803.2792868103429,
+        "score_best": -799.9186693734958,
+        "n_samples": 30,
+        "n_pairs_mean": 10.3,
+        "class_balance_mean": [
+          18.2,
+          13.766666666666667,
+          9.533333333333333,
+          5.733333333333333,
+          5.2,
+          0.7,
+          0.5333333333333333,
+          0.3333333333333333
+        ]
+      },
+      {
+        "family": "PF00832",
+        "score_mean": -890.9185680491586,
+        "score_logsumexp": -878.4903058997758,
+        "score_best": -875.2183984697008,
+        "n_samples": 30,
+        "n_pairs_mean": 12.8,
+        "class_balance_mean": [
+          16.2,
+          10.966666666666667,
+          7.6,
+          3.4,
+          3.033333333333333,
+          0.5,
+          0.03333333333333333,
+          0.26666666666666666
+        ]
+      },
+      {
+        "family": "PF26476",
+        "score_mean": -1029.934354961252,
+        "score_logsumexp": -1012.2061809845414,
+        "score_best": -1009.6649134585094,
+        "n_samples": 30,
+        "n_pairs_mean": 21.9,
+        "class_balance_mean": [
+          23.8,
+          19.866666666666667,
+          9.533333333333333,
+          6.933333333333334,
+          8.7,
+          0.4666666666666667,
+          0.5,
+          0.2
+        ]
+      },
+      {
+        "family": "PF02957",
+        "score_mean": -2614.502677104726,
+        "score_logsumexp": -2606.5419372639203,
+        "score_best": -2603.834388503866,
+        "n_samples": 30,
+        "n_pairs_mean": 24.866666666666667,
+        "class_balance_mean": [
+          11.766666666666667,
+          19.733333333333334,
+          13.9,
+          6.0,
+          6.933333333333334,
+          1.1333333333333333,
+          1.7,
+          0.8333333333333334
+        ]
+      },
+      {
+        "family": "PF21314",
+        "score_mean": -978.9830484143582,
+        "score_logsumexp": -960.7928105958363,
+        "score_best": -957.3919789431438,
+        "n_samples": 30,
+        "n_pairs_mean": 11.866666666666667,
+        "class_balance_mean": [
+          11.633333333333333,
+          10.666666666666666,
+          8.933333333333334,
+          4.333333333333333,
+          3.466666666666667,
+          0.4,
+          0.26666666666666666,
+          0.3
+        ]
+      },
+      {
+        "family": "PF18517",
+        "score_mean": -2577.9656080324085,
+        "score_logsumexp": -2561.4837250848423,
+        "score_best": -2558.132950858413,
+        "n_samples": 30,
+        "n_pairs_mean": 19.8,
+        "class_balance_mean": [
+          21.9,
+          14.433333333333334,
+          11.2,
+          6.966666666666667,
+          6.766666666666667,
+          0.8333333333333334,
+          0.5666666666666667,
+          0.3333333333333333
+        ]
+      },
+      {
+        "family": "PF25449",
+        "score_mean": -1051.2178943053486,
+        "score_logsumexp": -1042.9446283219133,
+        "score_best": -1040.1709191626053,
+        "n_samples": 30,
+        "n_pairs_mean": 9.4,
+        "class_balance_mean": [
+          6.8,
+          9.966666666666667,
+          5.066666666666666,
+          3.0,
+          3.433333333333333,
+          0.16666666666666666,
+          1.4666666666666666,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "label": "K=2: results/exp2_K2_anchor3/H_slices.npy",
+    "K": 2,
+    "total_mean": -11552.402897069625,
+    "is_tsb": false,
+    "per_family": [
+      {
+        "family": "PF07867",
+        "score_mean": -1355.8757983714584,
+        "score_logsumexp": -1338.444134673452,
+        "score_best": -1335.2884200469587,
+        "n_samples": 30,
+        "n_pairs_mean": 20.166666666666668,
+        "class_balance_mean": [
+          38.5,
+          34.5
+        ]
+      },
+      {
+        "family": "PF24155",
+        "score_mean": -825.9403343508792,
+        "score_logsumexp": -817.100274521818,
+        "score_best": -814.7244992861613,
+        "n_samples": 30,
+        "n_pairs_mean": 8.8,
+        "class_balance_mean": [
+          16.9,
+          37.1
+        ]
+      },
+      {
+        "family": "PF00832",
+        "score_mean": -938.6889309816544,
+        "score_logsumexp": -928.1007227918896,
+        "score_best": -925.3352061313694,
+        "n_samples": 30,
+        "n_pairs_mean": 9.833333333333334,
+        "class_balance_mean": [
+          14.566666666666666,
+          27.433333333333334
+        ]
+      },
+      {
+        "family": "PF26476",
+        "score_mean": -1045.3620255102626,
+        "score_logsumexp": -1029.1506317301166,
+        "score_best": -1025.7830792168243,
+        "n_samples": 30,
+        "n_pairs_mean": 22.366666666666667,
+        "class_balance_mean": [
+          32.13333333333333,
+          37.86666666666667
+        ]
+      },
+      {
+        "family": "PF02957",
+        "score_mean": -2675.2145960402854,
+        "score_logsumexp": -2663.3123257949055,
+        "score_best": -2660.0765668681934,
+        "n_samples": 30,
+        "n_pairs_mean": 20.166666666666668,
+        "class_balance_mean": [
+          31.2,
+          30.8
+        ]
+      },
+      {
+        "family": "PF21314",
+        "score_mean": -1001.5333685081962,
+        "score_logsumexp": -991.6250524558342,
+        "score_best": -988.4002512644844,
+        "n_samples": 30,
+        "n_pairs_mean": 9.4,
+        "class_balance_mean": [
+          20.0,
+          20.0
+        ]
+      },
+      {
+        "family": "PF18517",
+        "score_mean": -2622.934095159769,
+        "score_logsumexp": -2613.2772292205022,
+        "score_best": -2610.2725802634573,
+        "n_samples": 30,
+        "n_pairs_mean": 16.3,
+        "class_balance_mean": [
+          42.1,
+          20.9
+        ]
+      },
+      {
+        "family": "PF25449",
+        "score_mean": -1086.8537481471212,
+        "score_logsumexp": -1078.122830167675,
+        "score_best": -1074.899931692333,
+        "n_samples": 30,
+        "n_pairs_mean": 8.233333333333333,
+        "class_balance_mean": [
+          12.466666666666667,
+          17.533333333333335
+        ]
+      }
+    ]
+  }
+]
